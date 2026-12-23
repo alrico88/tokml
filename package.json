@@ -1,6 +1,6 @@
 {
   "name": "geokml",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "description": "Convert GeoJSON to KML with simplestyle support",
   "keywords": [
     "geo",
