@@ -64,6 +64,14 @@ describe('name & description', () => {
       documentName: 'Document Title',
       documentDescription: 'Document Description',
     }));
+  it('serializes non-string name values with String()', () => {
+    const kml = toKML({
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: [0, 0] },
+      properties: { name: ['A', 'B'] },
+    });
+    expect(kml).toContain('<name>A,B</name>');
+  });
 });
 
 describe('timestamp', () => {

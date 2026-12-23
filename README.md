@@ -97,7 +97,7 @@ Converts a GeoJSON `FeatureCollection`, `Feature`, or `Geometry` object into a K
 
 #### Feature style properties (`simplestyle: true`)
 
-- Markers (`Point`, `MultiPoint`): `icon-href` (verbatim icon URL), `marker-size`, `marker-symbol`, `marker-color`, `marker-shape`.
+- Markers (`Point`, `MultiPoint`): `icon-href` (verbatim icon URL), `marker-size`, `marker-symbol`, `marker-color`.
 - Lines & polygons (`LineString`, `MultiLineString`, `Polygon`, `MultiPolygon`): `stroke`, `stroke-width`, `stroke-opacity`, `fill`, `fill-opacity`.
 
 #### Exported Types
